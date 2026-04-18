@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brainstorm"
+  short_description: "Explore options before implementing changes"
+  default_prompt: "Use $brainstorm to think through a feature before coding."
