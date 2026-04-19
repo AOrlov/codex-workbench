@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mentor Mode"
+  short_description: "Challenge assumptions without implementing"
+  default_prompt: "Use $mentor-mode to critique my approach without making code changes."
